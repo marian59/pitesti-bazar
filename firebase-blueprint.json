@@ -1,0 +1,43 @@
+{
+  "entities": {
+    "Ad": {
+      "title": "Ad",
+      "description": "Anunț pe platforma Pitești Bazar pentru județul Argeș",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string", "maxLength": 200 },
+        "description": { "type": "string", "maxLength": 5000 },
+        "price": { "type": "number" },
+        "currency": { "type": "string", "enum": ["lei", "€"] },
+        "isNegotiable": { "type": "boolean" },
+        "isFree": { "type": "boolean" },
+        "city": { "type": "string", "maxLength": 100 },
+        "neighborhood": { "type": "string", "maxLength": 100 },
+        "category": { "type": "string", "maxLength": 100 },
+        "images": { "type": "array" },
+        "sellerName": { "type": "string", "maxLength": 100 },
+        "phone": { "type": "string", "maxLength": 30 },
+        "userId": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string" },
+        "status": { "type": "string", "enum": ["approved", "pending", "rejected"] },
+        "isFeatured": { "type": "boolean" },
+        "isPromoted": { "type": "boolean" },
+        "viewsCount": { "type": "number" },
+        "reportsCount": { "type": "number" },
+        "paymentStatus": { "type": "string" },
+        "paymentAmount": { "type": "number" },
+        "paymentRequestedAt": { "type": "string" },
+        "promotedUntil": { "type": "string" },
+        "rejectionReason": { "type": "string" },
+        "isUserCreated": { "type": "boolean" }
+      },
+      "required": ["title", "price", "currency", "city", "category", "sellerName", "phone", "status"]
+    }
+  },
+  "firestore": {
+    "/anunturi/{adId}": {
+      "schema": "Ad",
+      "description": "Colecția principală de anunțuri pentru județul Argeș"
+    }
+  }
+}

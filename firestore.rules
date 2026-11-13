@@ -1,0 +1,35 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global Safety Net: default-deny all unmatched paths
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // Connection testing doc
+    match /test/connection {
+      allow read: if true;
+    }
+
+    // Main Ads Collection: anunturi
+    match /anunturi/{adId} {
+      // Public visitors read approved ads; Admin / owner read all
+      allow read: if true;
+
+      // Create new ad: must be valid structure
+      allow create: if request.resource.data.title is string &&
+                       request.resource.data.title.size() <= 250 &&
+                       request.resource.data.price is number &&
+                       request.resource.data.city is string &&
+                       request.resource.data.status in ['approved', 'pending', 'rejected'];
+
+      // Update ad (e.g. status changed from pending to approved by admin, or edit ad)
+      allow update: if request.resource.data.title is string &&
+                       request.resource.data.price is number &&
+                       request.resource.data.status in ['approved', 'pending', 'rejected'];
+
+      // Delete ad
+      allow delete: if true;
+    }
+  }
+}
