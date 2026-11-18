@@ -1,6 +1,130 @@
 {
-  "buildCommand": "vite build",
+  "buildCommand": "npm run build",
   "outputDirectory": "dist",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/",
+      "has": [{ "type": "query", "key": "categorie", "value": "ZILIERI - Angajări în Argeș" }],
+      "destination": "/anunturi/zilieri-angajari-in-arges",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [{ "type": "query", "key": "categorie", "value": "Auto & Moto" }],
+      "destination": "/anunturi/auto-moto",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [{ "type": "query", "key": "categorie", "value": "Imobiliare" }],
+      "destination": "/anunturi/imobiliare",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [{ "type": "query", "key": "categorie", "value": "Electronice & Electrocasnice" }],
+      "destination": "/anunturi/electronice-electrocasnice",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [{ "type": "query", "key": "categorie", "value": "Casă și Grădină" }],
+      "destination": "/anunturi/casa-gradina",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [{ "type": "query", "key": "categorie", "value": "Modă & Frumusețe" }],
+      "destination": "/anunturi/moda-frumusete",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [{ "type": "query", "key": "categorie", "value": "Piese Auto" }],
+      "destination": "/anunturi/piese-auto",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [{ "type": "query", "key": "categorie", "value": "Servicii & Meșteșugari" }],
+      "destination": "/anunturi/servicii-mestesugari",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [{ "type": "query", "key": "categorie", "value": "Sport & Timp liber" }],
+      "destination": "/anunturi/sport-timp-liber",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [{ "type": "query", "key": "categorie", "value": "Agro & Industrie" }],
+      "destination": "/anunturi/agro-industrie",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [{ "type": "query", "key": "oras", "value": "Pitești" }],
+      "destination": "/anunturi/pitesti",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [{ "type": "query", "key": "oras", "value": "Mioveni" }],
+      "destination": "/anunturi/mioveni",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [{ "type": "query", "key": "oras", "value": "Curtea de Argeș" }],
+      "destination": "/anunturi/curtea-de-arges",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [{ "type": "query", "key": "oras", "value": "Câmpulung" }],
+      "destination": "/anunturi/campulung",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [{ "type": "query", "key": "oras", "value": "Topoloveni" }],
+      "destination": "/anunturi/topoloveni",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [{ "type": "query", "key": "oras", "value": "Costești" }],
+      "destination": "/anunturi/costesti",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [{ "type": "query", "key": "oras", "value": "Ștefănești" }],
+      "destination": "/anunturi/stefanesti",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [{ "type": "query", "key": "oras", "value": "Bascov" }],
+      "destination": "/anunturi/bascov",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [{ "type": "query", "key": "oras", "value": "Bradu" }],
+      "destination": "/anunturi/bradu",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [{ "type": "query", "key": "oras", "value": "Mărăcineni" }],
+      "destination": "/anunturi/maracineni",
+      "statusCode": 301
+    }
+  ],
   "headers": [
     {
       "source": "/robots.txt",
@@ -32,7 +156,7 @@
   ],
   "rewrites": [
     {
-      "source": "/((?!robots\\.txt|sitemap\\.xml).*)",
+      "source": "/((?!robots\\.txt|sitemap\\.xml|og-image\\.jpg|favicon\\.ico|assets/).*)",
       "destination": "/index.html"
     }
   ]

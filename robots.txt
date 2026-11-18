@@ -1,3 +1,14 @@
+User-agent: Bingbot
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
+
 User-agent: *
 Allow: /
+Disallow: /admin
+
 Sitemap: https://pitestibazar.ro/sitemap.xml

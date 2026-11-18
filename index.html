@@ -12,18 +12,78 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Pitești Bazar - Anunțuri gratuite Pitești, Mioveni, Curtea de Argeș</title>
-    <meta name="description" content="Anunțuri gratuite Pitești, Mioveni și Curtea de Argeș" />
-    <meta property="og:title" content="Pitești Bazar - Anunțuri gratuite Pitești, Mioveni, Curtea de Argeș" />
-    <meta property="og:description" content="Anunțuri gratuite Pitești, Mioveni și Curtea de Argeș" />
+    <meta name="description" content="Anunțuri gratuite verificate în Pitești, Mioveni, Curtea de Argeș și tot județul Argeș. Mașini, apartamente, telefoane, locuri de muncă zilieri. Fără țepe, verificate manual." />
+    <link rel="canonical" href="https://pitestibazar.ro/" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
+
+    <!-- OpenGraph -->
     <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://pitestibazar.ro/" />
+    <meta property="og:locale" content="ro_RO" />
+    <meta property="og:site_name" content="Pitești Bazar" />
+    <meta property="og:title" content="Pitești Bazar - Anunțuri gratuite Pitești, Mioveni, Curtea de Argeș" />
+    <meta property="og:description" content="Anunțuri gratuite verificate în Pitești, Mioveni, Curtea de Argeș și tot județul Argeș. Mașini, apartamente, telefoane, locuri de muncă zilieri. Fără țepe, verificate manual." />
+    <meta property="og:image" content="https://pitestibazar.ro/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Pitești Bazar - Anunțuri gratuite Pitești, Mioveni, Curtea de Argeș" />
-    <meta name="twitter:description" content="Anunțuri gratuite Pitești, Mioveni și Curtea de Argeș" />
+    <meta name="twitter:description" content="Anunțuri gratuite verificate în Pitești, Mioveni, Curtea de Argeș și tot județul Argeș. Mașini, apartamente, telefoane, locuri de muncă zilieri. Fără țepe, verificate manual." />
+    <meta name="twitter:image" content="https://pitestibazar.ro/og-image.jpg" />
+
     <meta name="google-site-verification" content="VNxYlvuaC-3an-uLc34atnEJ-qYz-QrXhQUzC24guxw" />
     <link rel="preconnect" href="https://firebasestorage.googleapis.com" crossorigin />
     <link rel="dns-prefetch" href="https://firebasestorage.googleapis.com" />
     <link rel="preconnect" href="https://firestore.googleapis.com" crossorigin />
     <link rel="dns-prefetch" href="https://firestore.googleapis.com" />
+
+    <!-- Schema.org JSON-LD: LocalBusiness + WebSite SearchAction -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "LocalBusiness",
+            "@id": "https://pitestibazar.ro/#organization",
+            "name": "Pitești Bazar",
+            "url": "https://pitestibazar.ro/",
+            "image": "https://pitestibazar.ro/og-image.jpg",
+            "telephone": "+40759586183",
+            "priceRange": "Gratuit",
+            "description": "Anunțuri gratuite verificate în Pitești, Mioveni, Curtea de Argeș și tot județul Argeș.",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Pitești",
+              "addressRegion": "Argeș",
+              "addressCountry": "RO"
+            },
+            "areaServed": [
+              { "@type": "AdministrativeArea", "name": "Argeș" },
+              { "@type": "City", "name": "Pitești" },
+              { "@type": "City", "name": "Mioveni" },
+              { "@type": "City", "name": "Curtea de Argeș" }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://pitestibazar.ro/#website",
+            "name": "Pitești Bazar",
+            "url": "https://pitestibazar.ro/",
+            "inLanguage": "ro-RO",
+            "publisher": { "@id": "https://pitestibazar.ro/#organization" },
+            "potentialAction": {
+              "@type": "SearchAction",
+              "target": "https://pitestibazar.ro/anunturi?q={search_term_string}",
+              "query-input": "required name=search_term_string"
+            }
+          }
+        ]
+      }
+    </script>
 
     <!-- Google tag (gtag.js) - Google Analytics 4 with GDPR Consent -->
     <script>
@@ -60,4 +120,3 @@
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
-
