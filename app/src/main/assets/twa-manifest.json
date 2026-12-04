@@ -1,0 +1,9 @@
+{
+    "name": "Pitesti Bazar",
+    "short_name": "Pitesti",
+    "description": "Anunturi gratuite si locuri de munca ca zilier in tot Judetul Arges",
+    "start_url": "https://pitestibazar.ro/",
+    "display": "fullscreen",
+    "orientation": "portrait",
+    "scope": "/"
+}
